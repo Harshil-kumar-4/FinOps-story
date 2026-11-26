@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Platform Capabilities &amp; Specialist Roles — Intelligent Cloud Economics Control Plane</title>
+  <meta name="description" content="Interactive showcase of all 8 FinOps & reliability specialist roles, the 5-layer conceptual control plane architecture, multi-cloud capability matrix, and product trust FAQ.">
+  <script>
+    (function () {
+      var theme = "light";
+      try {
+        localStorage.removeItem("icecp-theme");
+        var sessionOverride = sessionStorage.getItem("icecp-session-theme");
+        if (sessionOverride === "dark" || sessionOverride === "light") theme = sessionOverride;
+        else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) theme = "dark";
+      } catch (_) {
+        if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) theme = "dark";
+      }
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Unified Public Top Navbar -->
+  <header class="nav-header">
+    <a class="nav-brand" href="index.html">
+      <span class="nav-brand-dot" aria-hidden="true"></span>
+      <span class="nav-brand-text">Intelligent Cloud Economics Control Plane</span>
+    </a>
+
+    <div class="nav-right-cluster">
+      <nav class="nav-planes" aria-label="Primary Site Navigation">
+        <a href="index.html" class="nav-plane-link">Product Story</a>
+        <a href="capabilities.html" class="nav-plane-link active" aria-current="page">Platform Capabilities</a>
+      </nav>
+      <a href="https://harshil-kumar-4.github.io/portfolio/" target="_blank" rel="noopener noreferrer" class="nav-portfolio">
+        <span>About Me</span><span aria-hidden="true">↗</span>
+      </a>
+      <button id="nav-dropdown-toggle" class="nav-menu-btn" type="button" aria-expanded="false" aria-controls="nav-dropdown-menu" aria-label="Toggle jump index">
+        <span>Index</span><span aria-hidden="true">▾</span>
+      </button>
+      <button id="theme-toggle" class="theme-toggle-btn" type="button" aria-label="Toggle Light or Dark Theme">
+        <span id="theme-icon" aria-hidden="true">🌙</span>
+        <span class="theme-label" id="theme-label">Dark</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Viewport-Safe Compact Jump Menu -->
+  <nav id="nav-dropdown-menu" class="nav-dropdown" aria-label="Quick Jump Directory">
+    <div class="nav-dropdown-header">
+      <span class="nav-dropdown-title">Product &amp; Capability Index</span>
+      <button id="nav-dropdown-close" class="nav-dropdown-close" type="button" aria-label="Close directory">×</button>
+    </div>
+
+    <div class="nav-dropdown-group">
+      <div class="nav-dropdown-category">Product Story</div>
+      <a href="index.html#problem-evolution" class="nav-dropdown-pill">01 · Problem &amp; How Our Thinking Evolved</a>
+      <a href="index.html#operating-model" class="nav-dropdown-pill">02 · Operating Model &amp; Universal AI Freedom</a>
+      <a href="index.html#live-simulator" class="nav-dropdown-pill">03 · 4-Curve Forecast &amp; Scenario Simulator</a>
+      <a href="index.html#value-roadmap" class="nav-dropdown-pill">04 · Value Funnel &amp; Product Roadmap</a>
+    </div>
+
+    <div class="nav-dropdown-group">
+      <div class="nav-dropdown-category">Platform Capabilities</div>
+      <a href="capabilities.html#specialist-roles" class="nav-dropdown-pill">C1 · 7 Core + 1 Future SRE Specialist</a>
+      <a href="capabilities.html#conceptual-architecture" class="nav-dropdown-pill">C2 · 5-Layer Conceptual Architecture</a>
+      <a href="capabilities.html#capability-matrix" class="nav-dropdown-pill">C3 · Provider &amp; Capability Matrix</a>
+      <a href="capabilities.html#trust-faq" class="nav-dropdown-pill">C4 · Product &amp; Trust FAQ</a>
+    </div>
+
+    <div class="nav-dropdown-footer">
+      <a href="index.html#live-simulator" class="nav-dropdown-cta-link primary">Launch Interactive Scenario Simulator →</a>
+    </div>
+  </nav>
+
+  <main id="top">
+    <!-- CAPABILITIES HERO -->
+    <section class="hero-section" style="padding-bottom: 52px;">
+      <div class="hero-ambient-orb orb-a" aria-hidden="true"></div>
+      <div class="hero-ambient-orb orb-b" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="hero-eyebrow spatial-reveal">
+          <span class="hero-eyebrow-dot" aria-hidden="true"></span>
+          <span>Platform Capabilities · 7 Core Specialists Live + 1 Future SRE Triage Role</span>
+        </div>
+
+        <h1 class="hero-title spatial-reveal" style="max-width: 23ch;">
+          Seven live FinOps specialists. <span class="accent-gradient">Five governed layers. Zero black-box cloud writes.</span>
+        </h1>
+
+        <p class="hero-subtitle spatial-reveal">
+          Explore how seven live FinOps specialists collaborate today—alongside our future-scoped SRE Incident Triage facility—over a unified financial ledger, pluggable cloud or $0 local AI models, and customer-controlled GitOps.
+        </p>
+
+        <div class="hero-actions spatial-reveal" style="margin-bottom: 12px;">
+          <a href="#specialist-roles" class="btn-spatial btn-primary"><span>Inspect Specialist Roles (7 Live · 1 Future)</span><span aria-hidden="true">↓</span></a>
+          <a href="#conceptual-architecture" class="btn-spatial btn-coral"><span>View 5-Layer Architecture</span><span aria-hidden="true">↓</span></a>
+          <a href="index.html" class="btn-spatial btn-secondary"><span>← Back to Product Story</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION C1: INTERACTIVE SPECIALIST ROLE SHOWCASE -->
+    <section class="section-story section-alt" id="specialist-roles">
+      <div class="container">
+        <div class="editorial-header spatial-reveal">
+          <div class="tagline">C1 · Coordinated Specialist Mesh</div>
+          <h2>Interactive Specialist Role Showcase (7 Core Live + 1 Future SRE Triage)</h2>
+          <p class="lead">
+            Click any specialist below to inspect its business mission, the signals it evaluates, its safety &amp; governance boundary, and its current delivery status.
+          </p>
+        </div>
+
+        <div class="agents-layout spatial-reveal" style="margin-top: 0;">
+          <div class="agents-nav" id="specialist-selector-tabs" role="tablist" aria-label="8 FinOps and Reliability Specialists"></div>
+          <div class="surface-card agent-card interactive-glow" id="specialist-detail-panel" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION C2: HIGH-LEVEL 5-LAYER CONCEPTUAL ARCHITECTURE -->
+    <section class="section-story" id="conceptual-architecture">
+      <div class="container">
+        <div class="editorial-header spatial-reveal">
+          <div class="tagline">C2 · Conceptual Control Plane Architecture</div>
+          <h2>Five Governed Layers Separating AI Context From Financial &amp; Production Authority</h2>
+          <p class="lead">
+            Designed so FinOps practitioners, SREs, platform engineers, and CFOs share one source of truth—without ever handing raw cloud write keys or financial arithmetic to a language model.
+          </p>
+        </div>
+
+        <!-- Unified Financial Ledger & Dependency Context Callout -->
+        <div class="surface-card ledger-context-card interactive-glow spatial-reveal">
+          <div style="margin-bottom: 16px;">
+            <span class="code-chip" style="color: var(--ui-violet);">STRICT AUTHORITY SEPARATION</span>
+            <h3 style="font-size: 1.24rem; margin-top: 6px;">Unified Financial Ledger &amp; Dependency Context Engine</h3>
+          </div>
+
+          <div class="ledger-context-grid">
+            <div class="ledger-col fallback">
+              <div class="ledger-col-head">
+                <span class="squircle-icon squircle-emerald">FIN</span>
+                <div>
+                  <h4>Auditable Financial &amp; Policy Truth</h4>
+                  <span class="mono text-muted" style="font-size: 0.72rem;">100% Exact Ledger Authority</span>
+                </div>
+              </div>
+              <p>Governs enterprise billing records, negotiated rate cards, multi-year historical baselines, and active freeze policies with zero approximation or rounding drift.</p>
+            </div>
+
+            <div class="ledger-col">
+              <div class="ledger-col-head">
+                <span class="squircle-icon squircle-teal">TOP</span>
+                <div>
+                  <h4>Service &amp; Blast-Radius Lineage</h4>
+                  <span class="mono text-muted" style="font-size: 0.72rem;">Upstream &amp; Downstream Context</span>
+                </div>
+              </div>
+              <p>Maps how containers, virtual machines, scale sets, load balancers, and cost centers connect—so changes never ignore parent controllers or shared dependencies.</p>
+            </div>
+
+            <div class="ledger-col">
+              <div class="ledger-col-head">
+                <span class="squircle-icon squircle-violet">MEM</span>
+                <div>
+                  <h4>Institutional Incident &amp; Event Memory</h4>
+                  <span class="mono text-muted" style="font-size: 0.72rem;">Human SRE &amp; Seasonal Context</span>
+                </div>
+              </div>
+              <p>Recalls past engineer rejection reasons, postmortem lessons, and seasonal peak events (such as holiday checkout freezes) to enrich specialist recommendations.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5-Layer Conceptual Architecture Stack -->
+        <div class="cap-layers-stack spatial-reveal" id="conceptual-layers-stack"></div>
+      </div>
+    </section>
+
+    <!-- SECTION C3: PROVIDER & CAPABILITY MATRIX -->
+    <section class="section-story section-alt" id="capability-matrix">
+      <div class="container">
+        <div class="editorial-header spatial-reveal">
+          <div class="tagline">C3 · Honest Capability &amp; Ecosystem Posture</div>
+          <h2>Platform Capability &amp; Cloud Provider Matrix</h2>
+          <p class="lead">
+            Filter across capabilities that are live today (<code class="mono">Implemented</code>), actively expanding across multi-cloud &amp; data platforms (<code class="mono">In Progress</code>), or planned on our enterprise horizon (<code class="mono">Future Scope</code>).
+          </p>
+        </div>
+
+        <div class="surface-card matrix-card interactive-glow spatial-reveal">
+          <div class="matrix-card-head">
+            <div>
+              <span class="code-chip" style="color: var(--ui-primary);">TRANSPARENT PRODUCT MATURITY</span>
+              <h3 style="font-size: 1.24rem; margin-top: 6px;">Capability &amp; Connector Readiness Breakdown</h3>
+            </div>
+            <div class="segmented-bar" id="cap-filter-bar" role="tablist" aria-label="Filter Capabilities by Status">
+              <button type="button" class="seg-btn active" data-cap-filter="all">All Capabilities</button>
+              <button type="button" class="seg-btn" data-cap-filter="implemented">Implemented</button>
+              <button type="button" class="seg-btn" data-cap-filter="in_progress">In Progress</button>
+              <button type="button" class="seg-btn" data-cap-filter="future">Future Scope</button>
+            </div>
+          </div>
+
+          <div class="eng-table-wrap">
+            <table class="eng-table">
+              <thead>
+                <tr>
+                  <th>Capability / Ecosystem Area</th>
+                  <th>Status</th>
+                  <th>What Works Today &amp; Active Scope</th>
+                  <th>Safety &amp; Governance Model</th>
+                </tr>
+              </thead>
+              <tbody id="capability-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION C4: PRODUCT & TRUST FAQ ACCORDION -->
+    <section class="section-story" id="trust-faq">
+      <div class="container">
+        <div class="editorial-header spatial-reveal" style="margin-bottom: 24px;">
+          <div class="tagline">C4 · Product &amp; Trust FAQ</div>
+          <h2>Frequently Asked Questions From FinOps, SRE &amp; Engineering Leaders</h2>
+        </div>
+
+        <div class="questions-list spatial-reveal" id="public-faq-list"></div>
+
+        <!-- Closing CTA -->
+        <div class="closing-card spatial-reveal" style="margin-top: 56px;">
+          <h2>Experience the closed-loop workflow in action.</h2>
+          <p>Step through our 4-curve deduplicated forecast and interactive production safety simulator on the Product Story page.</p>
+          <div style="display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
+            <a href="index.html#live-simulator" class="btn-spatial btn-coral"><span>Launch 4-Scenario Live Simulator</span><span aria-hidden="true">→</span></a>
+            <a href="index.html" class="btn-spatial" style="background: #FFFFFF; color: #0F172A;"><span>← Back to Product Story</span></a>
+            <a href="https://harshil-kumar-4.github.io/portfolio/" target="_blank" rel="noopener noreferrer" class="btn-spatial" style="background: rgba(255,255,255,0.12); color: #FFFFFF; border: 1px solid rgba(255,255,255,0.28);"><span>About Me</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-story">
+    <div class="container">
+      <div class="footer-links">
+        <a href="#top">Back to Top ↑</a>
+        <a href="index.html">Product Story &amp; Live Simulator</a>
+        <a href="#specialist-roles">Specialist Mesh (7 + 1)</a>
+        <a href="https://harshil-kumar-4.github.io/portfolio/" target="_blank" rel="noopener noreferrer">About Me ↗</a>
+      </div>
+      <p class="mono" style="font-size: 0.78rem;">
+        Intelligent Cloud Economics Control Plane · Platform Capabilities &amp; Trust Overview
+      </p>
+    </div>
+  </footer>
+
+  <script src="story-public.js"></script>
+</body>
+</html>

@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Intelligent Cloud Economics Control Plane — Product Story</title>
+  <meta name="description" content="Cloud cost changes proven safe for production, reversible in GitOps, and verified on invoices. Uniting pluggable cloud or local AI reasoning with deterministic financial math and an independent SRE safety veto.">
+  <script>
+    (function () {
+      var theme = "light";
+      try {
+        localStorage.removeItem("icecp-theme");
+        var sessionOverride = sessionStorage.getItem("icecp-session-theme");
+        if (sessionOverride === "dark" || sessionOverride === "light") theme = sessionOverride;
+        else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) theme = "dark";
+      } catch (_) {
+        if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) theme = "dark";
+      }
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Unified Public Top Navbar -->
+  <header class="nav-header">
+    <a class="nav-brand" href="index.html">
+      <span class="nav-brand-dot" aria-hidden="true"></span>
+      <span class="nav-brand-text">Intelligent Cloud Economics Control Plane</span>
+    </a>
+
+    <div class="nav-right-cluster">
+      <nav class="nav-planes" aria-label="Primary Site Navigation">
+        <a href="index.html" class="nav-plane-link active" aria-current="page">Product Story</a>
+        <a href="capabilities.html" class="nav-plane-link">Platform Capabilities</a>
+      </nav>
+      <a href="https://harshil-kumar-4.github.io/portfolio/" target="_blank" rel="noopener noreferrer" class="nav-portfolio">
+        <span>About Me</span><span aria-hidden="true">↗</span>
+      </a>
+      <button id="nav-dropdown-toggle" class="nav-menu-btn" type="button" aria-expanded="false" aria-controls="nav-dropdown-menu" aria-label="Toggle jump index">
+        <span>Index</span><span aria-hidden="true">▾</span>
+      </button>
+      <button id="theme-toggle" class="theme-toggle-btn" type="button" aria-label="Toggle Light or Dark Theme">
+        <span id="theme-icon" aria-hidden="true">🌙</span>
+        <span class="theme-label" id="theme-label">Dark</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Viewport-Safe Compact Jump Menu -->
+  <nav id="nav-dropdown-menu" class="nav-dropdown" aria-label="Quick Jump Directory">
+    <div class="nav-dropdown-header">
+      <span class="nav-dropdown-title">Product &amp; Capability Index</span>
+      <button id="nav-dropdown-close" class="nav-dropdown-close" type="button" aria-label="Close directory">×</button>
+    </div>
+
+    <div class="nav-dropdown-group">
+      <div class="nav-dropdown-category">Product Story</div>
+      <a href="index.html#problem-evolution" class="nav-dropdown-pill">01 · Problem &amp; How Our Thinking Evolved</a>
+      <a href="index.html#operating-model" class="nav-dropdown-pill">02 · Operating Model &amp; Universal AI Freedom</a>
+      <a href="index.html#live-simulator" class="nav-dropdown-pill">03 · 4-Curve Forecast &amp; Scenario Simulator</a>
+      <a href="index.html#value-roadmap" class="nav-dropdown-pill">04 · Value Funnel &amp; Product Roadmap</a>
+    </div>
+
+    <div class="nav-dropdown-group">
+      <div class="nav-dropdown-category">Platform Capabilities</div>
+      <a href="capabilities.html#specialist-roles" class="nav-dropdown-pill">C1 · 7 Core + 1 Future SRE Specialist</a>
+      <a href="capabilities.html#conceptual-architecture" class="nav-dropdown-pill">C2 · 5-Layer Conceptual Architecture</a>
+      <a href="capabilities.html#capability-matrix" class="nav-dropdown-pill">C3 · Provider &amp; Capability Matrix</a>
+      <a href="capabilities.html#trust-faq" class="nav-dropdown-pill">C4 · Product &amp; Trust FAQ</a>
+    </div>
+
+    <div class="nav-dropdown-footer">
+      <a href="capabilities.html" class="nav-dropdown-cta-link primary">Explore Platform Capabilities →</a>
+    </div>
+  </nav>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <canvas id="hero-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-ambient-orb orb-a" aria-hidden="true"></div>
+      <div class="hero-ambient-orb orb-b" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="hero-eyebrow spatial-reveal">
+          <span class="hero-eyebrow-dot" aria-hidden="true"></span>
+          <span>Reliability-Constrained Cloud Economics Control Plane</span>
+        </div>
+
+        <h1 class="hero-title spatial-reveal">
+          Cloud cost changes proven <span class="accent-gradient">safe for production, reversible in GitOps, and verified on invoices.</span>
+        </h1>
+
+        <p class="hero-subtitle spatial-reveal">
+          Born from a real-world discovery: finding idle or oversized cloud resources is easy, but proving a change won't break production SLOs, trigger autoscaler loops, or strand active commitments is where every legacy tool stalls. We pair conversational AI context with deterministic financial math, an unconditional SRE safety veto, and customer-owned GitOps.
+        </p>
+
+        <div class="hero-actions spatial-reveal">
+          <a href="capabilities.html" class="btn-spatial btn-primary"><span>Explore Platform Capabilities &amp; Specialist Mesh</span><span aria-hidden="true">→</span></a>
+          <a href="#live-simulator" class="btn-spatial btn-coral"><span>Step Through 4 Live Scenarios</span><span aria-hidden="true">↓</span></a>
+          <a href="#operating-model" class="btn-spatial btn-secondary"><span>See Universal Cloud &amp; Local AI</span><span aria-hidden="true">↓</span></a>
+        </div>
+
+        <!-- 4-Metric Outcome Strip -->
+        <div class="surface-card hero-kpi-strip interactive-glow spatial-reveal" style="margin-top: 28px;">
+          <div class="hero-kpi-slot">
+            <div class="hero-kpi-head"><span class="hero-kpi-label">Coordinated Intelligence</span><span class="squircle-icon squircle-violet" aria-hidden="true">7+1</span></div>
+            <div class="hero-kpi-val">7 Core Specialists</div>
+            <div class="hero-kpi-badges"><span class="ev-badge ev-implemented">7 Live</span><span class="ev-badge ev-target">+1 Future SRE</span></div>
+            <div class="hero-kpi-sub">7 FinOps roles live today (Discovery, Drift, Sizing, Forecast, Commitments, Allocation &amp; Co-Pilot) + Future SRE Triage.</div>
+          </div>
+          <div class="hero-kpi-slot">
+            <div class="hero-kpi-head"><span class="hero-kpi-label">Financial &amp; SRE Authority</span><span class="squircle-icon squircle-emerald" aria-hidden="true">0%</span></div>
+            <div class="hero-kpi-val">Zero-Hallucination Math</div>
+            <div class="hero-kpi-badges"><span class="ev-badge ev-implemented">Deterministic Core</span></div>
+            <div class="hero-kpi-sub">AI interprets intent and explains context; exact fixed-point engines verify every dollar, discount, and safety check.</div>
+          </div>
+          <div class="hero-kpi-slot">
+            <div class="hero-kpi-head"><span class="hero-kpi-label">Model Sovereignty</span><span class="squircle-icon squircle-indigo" aria-hidden="true">AI</span></div>
+            <div class="hero-kpi-val">Any AI or Local LLM</div>
+            <div class="hero-kpi-badges"><span class="ev-badge ev-tested">BYOK or $0 Local</span></div>
+            <div class="hero-kpi-sub">Bring Your Own Key for OpenAI, Azure, Claude, or Gemini—or run 100% private $0 self-hosted Qwen, DeepSeek &amp; Llama.</div>
+          </div>
+          <div class="hero-kpi-slot">
+            <div class="hero-kpi-head"><span class="hero-kpi-label">Governed Delivery</span><span class="squircle-icon squircle-coral squircle-wide" aria-hidden="true">A0–A4</span></div>
+            <div class="hero-kpi-val">Closed-Loop Proof</div>
+            <div class="hero-kpi-badges"><span class="ev-badge ev-implemented">Reversible GitOps</span></div>
+            <div class="hero-kpi-sub">Graduated <code class="mono">A0–A4</code> autonomy, paired forward + rollback Customer-CI Pull Requests &amp; invoice-reconciled savings.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 01: WHY CLOUD COST TICKETS DIE & HOW OUR THINKING EVOLVED -->
+    <section class="section-story section-alt" id="problem-evolution">
+      <div class="container">
+        <div class="editorial-header spatial-reveal">
+          <div class="tagline">01 · The Problem &amp; Evolution</div>
+          <h2>Why Cloud Cost Tickets Stall in Engineering Backlogs &amp; How Our Thinking Evolved</h2>
+          <p class="lead">
+            A low average CPU chart never tells an on-call engineer whether downsizing will cause an out-of-memory crash during peak checkout, trigger a Kubernetes autoscaler loop, or strand a pre-paid Reservation. Solving execution required uniting six disconnected enterprise contexts.
+          </p>
+        </div>
+
+        <!-- 6-Stage Closed Loop -->
+        <div class="overview-flow-grid spatial-reveal" id="public-flow-grid"></div>
+
+        <!-- Interactive 6-Signal Convergence Slider -->
+        <div class="convergence-wrapper" id="convergence-pin">
+          <div class="convergence-sticky">
+            <div class="convergence-card" id="convergence-grid">
+              <div class="convergence-scene" id="convergence-scene">
+                <svg id="convergence-spokes" class="convergence-spokes" viewBox="-520 -215 1040 430" preserveAspectRatio="xMidYMid meet" aria-hidden="true"></svg>
+
+                <div class="signal-chip" id="chip-pol"><span class="signal-chip-dot" style="background: var(--ui-amber);"></span>Governance Policies &amp; Freeze Windows</div>
+                <div class="signal-chip" id="chip-cost"><span class="signal-chip-dot" style="background: var(--ui-primary);"></span>Billing Ledgers, Commitments &amp; Invoices</div>
+                <div class="signal-chip" id="chip-inv"><span class="signal-chip-dot" style="background: var(--ui-teal);"></span>Scale Sets, Kubernetes HPA &amp; Ownership</div>
+                <div class="signal-chip" id="chip-met"><span class="signal-chip-dot" style="background: var(--ui-emerald);"></span>Peak CPU, Working-Set Memory &amp; Disk IOPS</div>
+                <div class="signal-chip" id="chip-log"><span class="signal-chip-dot" style="background: var(--ui-crimson);"></span>SLO Error Budgets &amp; Live Health Signals</div>
+                <div class="signal-chip" id="chip-dep"><span class="signal-chip-dot" style="background: var(--ui-violet);"></span>Dependency Blast Radius &amp; Incident Memory</div>
+
+                <div class="signal-core" id="convergence-core"><div class="signal-core-title">One Decision Plane</div></div>
+              </div>
+
+              <div class="convergence-controls-bar">
+                <div class="convergence-scrubber-box">
+                  <label for="signal-slider" class="mono" style="font-size: 0.74rem; font-weight: 700; color: var(--ui-primary);">SCROLL OR SCRUB:</label>
+                  <input type="range" id="signal-slider" class="convergence-slider" min="0" max="100" value="0" aria-label="Converge enterprise signals">
+                  <button type="button" class="conv-preset-btn active" data-conv="0">0% Siloed</button>
+                  <button type="button" class="conv-preset-btn" data-conv="50">50% Correlating</button>
+                  <button type="button" class="conv-preset-btn" data-conv="100">100% Unified</button>
+                </div>
+                <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
+                  <span id="convergence-status-text" style="font-size: 0.82rem; color: var(--ui-text-secondary);">Drag slider or scroll to converge all 6 isolated enterprise signals into One Decision Plane.</span>
+                  <span id="convergence-progress-text" class="code-chip">0% Converged</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Structural FinOps Gaps -->
+        <div class="gaps-grid spatial-reveal" id="public-gaps-grid"></div>
+
+        <!-- How Our Approach Evolved (3-Stage Journey) -->
+        <div style="margin-top: 36px;">
+          <h3 style="font-size: 1.26rem; margin-bottom: 6px;">How Our Product Philosophy Evolved</h3>
+          <p style="font-size: 0.9rem; color: var(--ui-text-secondary);">Moving beyond passive cost reporting and unconstrained AI wrappers into a deterministic, reliability-first control plane.</p>
+          <div class="evolution-grid spatial-reveal" id="evolution-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 02: OPERATING MODEL, UNIVERSAL AI FREEDOM & GRADUATED AUTONOMY -->
+    <section class="section-story" id="operating-model">
+      <div class="container">
+        <div class="editorial-header spatial-reveal">
+          <div class="tagline">02 · Operating Model &amp; Universal AI Freedom</div>
+          <h2>AI Understands Intent. Deterministic Engines Prove Every Dollar &amp; Safety Gate.</h2>
+          <p class="lead">
+            Language models excel at parsing messy human questions, summarizing incident context, and drafting executive narratives—but they never touch currency arithmetic, commitment sizing, or production write permissions.
+          </p>
+        </div>
+
+        <div class="golden-rule-banner rule-emerald spatial-reveal">
+          <span class="golden-rule-pill">CORE OPERATING PRINCIPLE · UNCONDITIONAL SAFETY VETO</span>
+          <p><strong>“AI Understands Intent &amp; Explains Context. Deterministic Engines Calculate Every Dollar &amp; Hold Absolute Safety Veto Power—an AI confidence score can never override a failed health check or stressed SLO.”</strong></p>
+        </div>
+
+        <!-- 3 Architectural Pillars -->
+        <div class="pillars-grid spatial-reveal">
+          <div class="surface-card pillar-card interactive-glow">
+            <div class="pillar-lead">
+              <div class="squircle-icon squircle-violet">AI</div>
+              <h3>Bounded Cognitive &amp; Co-Pilot Layer</h3>
+              <p>Translates natural-language intent into scoped analysis plans, synthesizes read-only incident context, and explains complex multi-cloud trade-offs in plain English.</p>
+            </div>
+            <ul class="pillar-list">
+              <li>Untrusted cloud tags &amp; logs isolated against prompt injection</li>
+              <li>Extracts custom time windows, scopes, and business constraints from prose</li>
+              <li>Zero currency math, zero policy overrides, and zero cloud write access</li>
+            </ul>
+          </div>
+
+          <div class="surface-card pillar-card interactive-glow">
+            <div class="pillar-lead">
+              <div class="squircle-icon squircle-emerald">FIN</div>
+              <h3>Exact Fixed-Point Financial &amp; Portfolio Engines</h3>
+              <p>Unified Financial Ledger &amp; Portfolio Optimization Engines computing exact cent-level reconciliation, workload sizing, and multi-year commitment strategies.</p>
+            </div>
+            <ul class="pillar-list">
+              <li>Zero floating-point drift &amp; zero LLM math hallucinations</li>
+              <li>Sizes workload waste first before optimizing commitment portfolios</li>
+              <li>Prices changes from live enterprise rate catalogs &amp; observed duty cycles</li>
+            </ul>
+          </div>
+
+          <div class="surface-card pillar-card interactive-glow">
+            <div class="pillar-lead">
+              <div class="squircle-icon squircle-indigo">SRE</div>
+              <h3>Independent Safety Veto &amp; Reversible GitOps</h3>
+              <p>Every recommendation must clear an independent SRE safety check before approval—and executes strictly as paired forward + rollback Pull Requests in customer CI.</p>
+            </div>
+            <ul class="pillar-list">
+              <li>Hard veto on memory pressure, stressed SLOs, or autoscaler oscillation</li>
+              <li>Fails closed (<code class="mono">Inconclusive</code>) whenever telemetry or health checks are missing</li>
+              <li>Zero cloud write credentials stored; sub-5-second emergency stop switch</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- NEW Highlight Card: Universal AI Freedom (Platform Managed vs BYOK / Local $0 LLM) -->
+        <div class="surface-card ai-freedom-card interactive-glow spatial-reveal">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; flex-wrap: wrap;">
+            <div>
+              <span class="status-badge implemented"><span class="pip"></span>Implemented · Zero Vendor Lock-In</span>
+              <h3 style="font-size: 1.32rem; margin-top: 8px;">Universal AI Freedom: Platform-Managed, Bring Your Own Key, or $0 Local LLM</h3>
+              <p style="font-size: 0.88rem; color: var(--ui-text-secondary); max-width: 74ch; margin-top: 4px;">
+                Switch seamlessly in Settings between platform-managed models, your organization's commercial cloud AI keys, or 100% air-gapped self-hosted local models—complete with separated Input/Output token cost transparency and 100% deterministic offline continuity.
+              </p>
+            </div>
+            <div class="segmented-bar" id="ai-mode-tabs" role="tablist" aria-label="AI Deployment Mode">
+              <button type="button" class="seg-btn active" data-ai-mode="byok">Bring Your Own Key</button>
+              <button type="button" class="seg-btn" data-ai-mode="local">$0 Self-Hosted Local</button>
+              <button type="button" class="seg-btn" data-ai-mode="managed">Platform Managed</button>
+            </div>
+          </div>
+
+          <div class="ai-freedom-grid">
+            <div>
+              <div id="ai-mode-detail" class="surface-subtle" style="padding: 18px; border-radius: var(--radius-md); border: 1px solid var(--ui-border);"></div>
+              <div class="provider-pill-row">
+                <span class="provider-pill">OpenAI</span>
+                <span class="provider-pill">Azure OpenAI</span>
+                <span class="provider-pill">Anthropic Claude</span>
+                <span class="provider-pill">Google Gemini</span>
+                <span class="provider-pill local-zero">Local Self-Hosted · Qwen, DeepSeek &amp; Llama ($0 Token Fee)</span>
+              </div>
+            </div>
+
+            <div class="surface-subtle" style="padding: 18px; border-radius: var(--radius-md); border: 1px solid var(--ui-border);">
+              <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px;">
+                <span class="mono" style="font-size: 0.74rem; font-weight: 700; color: var(--ui-primary);">LIVE 3-LIGHT SYSTEM POSTURE</span>
+                <span class="ev-badge ev-implemented">Real-Time Diagnostics</span>
+              </div>
+              <div class="health-3light-pod">
+                <div class="health-light-row">
+                  <span class="health-light-left"><span class="health-dot"></span><span>AI Cognitive Gateway</span></span>
+                  <span class="mono text-muted" style="font-size: 0.74rem;">Input / Output Cost Metered</span>
+                </div>
+                <div class="health-light-row">
+                  <span class="health-light-left"><span class="health-dot"></span><span>7-Specialist Core Mesh</span></span>
+                  <span class="mono text-muted" style="font-size: 0.74rem;">100% Deterministic Offline</span>
+                </div>
+                <div class="health-light-row">
+                  <span class="health-light-left"><span class="health-dot"></span><span>Unified Financial Ledger</span></span>
+                  <span class="mono text-muted" style="font-size: 0.74rem;">Tenant-Isolated &amp; Audited</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dual-Mode Control Studio + Pre-Deployment PR Cost Guardrails -->
+        <div class="studio-fed-grid spatial-reveal">
+          <div class="surface-card studio-card interactive-glow">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap;">
+              <div>
+                <span class="status-badge implemented"><span class="pip"></span>Implemented · Interactive Workspace</span>
+                <h3 style="font-size: 1.22rem; margin-top: 8px;">Dual-Mode Control Studio</h3>
+              </div>
+              <div class="segmented-bar" role="tablist" aria-label="Studio Mode Preview">
+                <button type="button" class="seg-btn active" data-studio-mode="guided">Guided Specialist Scan</button>
+                <button type="button" class="seg-btn" data-studio-mode="copilot">Conversational Co-Pilot</button>
+              </div>
+            </div>
+            <div id="studio-mode-view" class="surface-subtle" style="padding: 16px;"></div>
+            <div class="window-chips-row">
+              <span class="win-chip">7d–90d Presets</span>
+              <span class="win-chip highlight">Custom 1–365d Windows</span>
+              <span class="win-chip highlight">Amortized vs. Cash Basis</span>
+              <span class="win-chip">Multi-Lens Reports</span>
+            </div>
+          </div>
+
+          <div class="surface-card federation-card interactive-glow">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap;">
+              <div>
+                <span class="status-badge implemented"><span class="pip"></span>Implemented · Shift-Left Prevention</span>
+                <h3 style="font-size: 1.22rem; margin-top: 8px;">Pre-Deployment Pull Request Cost Guardrails</h3>
+              </div>
+              <a href="capabilities.html#conceptual-architecture" class="node-deeplink">How It Works →</a>
+            </div>
+            <p style="font-size: 0.87rem; color: var(--ui-text-secondary);">
+              Stops cloud waste before it ever deploys. Evaluates Infrastructure-as-Code Pull Requests and IDE plans against live enterprise rate cards, mandatory ownership tags, and team budgets.
+            </p>
+            <div class="auth-stage-box">
+              <h4><span>Pull Request Cost, Tag &amp; Autoscaler Check</span><span class="code-chip">Read-Only IDE Bridge</span></h4>
+              <p>Surfaces exact monthly cost deltas and autoscaler misconfigurations directly in engineering reviews—while blocking any destructive cloud write commands from external copilots.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Graduated Autonomy Spectrum -->
+        <div style="margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+          <h3 style="font-size: 1.28rem;">Graduated <code class="mono">A0–A4</code> Autonomy: Automation Is Earned by Track Record, Never Assumed</h3>
+          <a href="capabilities.html#trust-faq" class="node-deeplink">Read Autonomy Safeguards →</a>
+        </div>
+        <div class="autonomy-grid spatial-reveal" id="autonomy-grid"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 03: 4-CURVE DEDUPLICATED FORECAST & 4-SCENARIO LIVE SIMULATOR -->
+    <section class="section-story section-alt" id="live-simulator">
+      <div class="container">
+        <div class="editorial-header spatial-reveal">
+          <div class="tagline">03 · Coordinated Forecast &amp; Interactive Simulator</div>
+          <h2>Zero Double-Counted Dollars &amp; Step-by-Step Production Safety Walkthroughs</h2>
+          <p class="lead">
+            When sizing and commitment specialists run in silos, companies accidentally buy 1-year or 3-year commitments to cover bloated capacity they were about to downsize. Our specialists collaborate in one run—subtracting workload waste before sizing commitments.
+          </p>
+        </div>
+
+        <!-- Interactive 4-Curve Deduplicated Forecast Chart -->
+        <div class="surface-card composite-report-card interactive-glow spatial-reveal">
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 14px;">
+            <div>
+              <span class="status-badge implemented"><span class="pip"></span>Unified Multi-Specialist Report · Zero Overlap</span>
+              <h3 style="font-size: 1.28rem; margin-top: 6px;">Interactive Multi-Lens Report &amp; 4-Curve Deduplicated Spend Forecast</h3>
+            </div>
+            <a href="capabilities.html#specialist-roles" class="node-deeplink">Meet the Specialist Mesh →</a>
+          </div>
+
+          <div class="lens-bar" id="report-lens-bar" role="tablist" aria-label="Report Lenses"></div>
+
+          <div class="composite-body-grid">
+            <div class="forecast-chart-box">
+              <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; flex-wrap: wrap;">
+                <div>
+                  <div style="font-weight: 700; font-size: 0.94rem;">90-Day Collaborative Spend Trajectory (With Confidence Band)</div>
+                  <div style="font-size: 0.77rem; color: var(--ui-text-muted); margin-top: 2px;">
+                    Baseline <strong>$20,000</strong> − Workload Sizing <strong>$2,400</strong> − Post-Sizing Commitments <strong>$1,320</strong> (<span class="mono">$480</span> overlap removed) = <strong>$16,280/mo</strong>
+                  </div>
+                </div>
+                <span class="code-chip" style="color: var(--ui-emerald);">-$3,720/mo Deduplicated Net</span>
+              </div>
+
+              <div class="curve-legend-row" id="curve-legend-row">
+                <button type="button" class="curve-toggle" data-curve="base"><span class="curve-swatch" style="background: #94A3B8;"></span>Baseline Trajectory: $20,000</button>
+                <button type="button" class="curve-toggle" data-curve="plumb"><span class="curve-swatch" style="background: #3645F5;"></span>Workload Sizing Applied: $17,600 (-$2,400)</button>
+                <button type="button" class="curve-toggle" data-curve="apex"><span class="curve-swatch" style="background: #F59E0B;"></span>Commitment Optimization: $18,200 (-$1,800)</button>
+                <button type="button" class="curve-toggle" data-curve="combined"><span class="curve-swatch" style="background: #16A34A;"></span>Deduplicated Combined Target: $16,280</button>
+                <button type="button" class="curve-toggle" data-curve="budget"><span class="curve-swatch" style="background: #E11D48; border-radius: 2px; height: 3px; width: 12px;"></span>Budget: $19,000</button>
+              </div>
+
+              <svg id="augur-4curve-svg" class="forecast-svg" viewBox="0 0 620 220" role="img" aria-label="4-Curve Deduplicated Spend Trajectory Chart"></svg>
+            </div>
+
+            <div class="lens-detail-box" id="lens-detail-box" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <!-- 4-Scenario Interactive Walkthrough Simulator -->
+        <div style="margin: 36px 0 14px; display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;">
+          <h3 style="font-size: 1.32rem;">Interactive Scenario Simulator: See How Real-World Safety &amp; Financial Guards Behave</h3>
+          <span class="ev-badge ev-tested">4 End-to-End Walkthroughs</span>
+        </div>
+
+        <div class="scenario-tabs-bar spatial-reveal" id="scenario-tabs" role="tablist" aria-label="Interactive Scenarios"></div>
+
+        <div class="surface-card simulator-container interactive-glow spatial-reveal" id="scenario-player">
+          <div class="simulator-header">
+            <div class="sim-status-title">
+              <span class="sim-pulse-dot" aria-hidden="true"></span>
+              <div>
+                <div id="sim-runner-title" class="mono" style="font-weight: 700; font-size: 0.86rem;">SCENARIO WALKTHROUGH</div>
+                <div id="sim-runner-sub" style="font-size: 0.78rem; color: var(--ui-text-muted);"></div>
+              </div>
+            </div>
+            <div class="sim-controls">
+              <button class="btn-sim" id="sim-prev-btn" type="button">← Prev</button>
+              <button class="btn-sim" id="sim-play-btn" type="button">▶ Auto-Play</button>
+              <button class="btn-sim" id="sim-next-btn" type="button">Next →</button>
+              <button class="btn-sim" id="sim-reset-btn" type="button">Reset</button>
+            </div>
+          </div>
+
+          <div class="sim-body">
+            <div class="sim-steps-list" id="sim-steps-nav"></div>
+            <div class="sim-display" id="sim-display" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04: VERIFIED VALUE FUNNEL & HONEST PRODUCT ROADMAP -->
+    <section class="section-story" id="value-roadmap">
+      <div class="container">
+        <div class="editorial-header spatial-reveal">
+          <div class="tagline">04 · Verified Value &amp; Honest Roadmap</div>
+          <h2>Celebrating Prevented Outages Alongside Invoice-Reconciled Savings</h2>
+          <p class="lead">
+            Most cloud cost tools inflate dashboards with unsafe theoretical projections. We measure every recommendation through a strict three-stage value funnel—and publish an honest view of what is live today versus in progress.
+          </p>
+        </div>
+
+        <!-- 3-Stage Value Funnel -->
+        <div class="funnel-3col-grid spatial-reveal">
+          <div class="surface-card funnel-stage-card interactive-glow">
+            <div class="funnel-stage-top"><span class="code-chip">STAGE 01 · QUALIFIED OPPORTUNITY</span><span class="ev-badge ev-implemented">Exact Rate Math</span></div>
+            <div class="funnel-stage-title">Duty-Cycle &amp; Portfolio Qualified</div>
+            <p>Replaces flat 730-hour list-price guesses with enterprise negotiated rates, real active runtime hours, and post-sizing commitment deduplication.</p>
+          </div>
+          <div class="surface-card funnel-stage-card veto interactive-glow">
+            <div class="funnel-stage-top"><span class="code-chip" style="color: var(--ui-emerald);">STAGE 02 · PREVENTED INCIDENTS</span><span class="ev-badge ev-tested">First-Class SRE Value</span></div>
+            <div class="funnel-stage-title">Unsafe Changes Vetoed ($0 Overstated)</div>
+            <p>Blocks memory-starved downsizes, stressed latency budgets, failed health probes, and Kubernetes autoscaler loops before they ever hit engineering queues.</p>
+          </div>
+          <div class="surface-card funnel-stage-card realized interactive-glow">
+            <div class="funnel-stage-top"><span class="code-chip" style="color: var(--ui-primary);">STAGE 03 · INVOICE-RECONCILED NET</span><span class="ev-badge ev-implemented">CFO-Auditable</span></div>
+            <div class="funnel-stage-title">Verified on Closed Monthly Bills</div>
+            <p>Compares traffic-adjusted baselines against finalized monthly cloud invoices—automatically isolating concurrent feature rollouts instead of claiming false credit.</p>
+          </div>
+        </div>
+
+        <!-- Honest 3-Column Capability & Roadmap Status -->
+        <div class="editorial-header spatial-reveal" style="margin: 56px 0 24px;">
+          <div class="tagline">Transparent Delivery Posture</div>
+          <h2>Capability &amp; Product Roadmap Status</h2>
+          <p class="lead">Clear separation between capabilities live in the platform today, active multi-cloud &amp; fleet stress-testing work, and future enterprise horizon items.</p>
+        </div>
+
+        <div class="roadmap-public-grid spatial-reveal" id="public-roadmap-grid"></div>
+
+        <!-- Closing CTA -->
+        <div class="closing-card spatial-reveal" style="margin-top: 56px;">
+          <h2>Meet the Specialist Mesh &amp; 5-Layer Control Plane.</h2>
+          <p>Explore our 7 live FinOps specialists (+1 future SRE Incident Triage role), inspect the conceptual architecture, and review our provider &amp; trust matrix.</p>
+          <div style="display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
+            <a href="capabilities.html" class="btn-spatial btn-coral"><span>Explore Platform Capabilities</span><span aria-hidden="true">→</span></a>
+            <a href="capabilities.html#trust-faq" class="btn-spatial" style="background: #FFFFFF; color: #0F172A;"><span>Read Product &amp; Trust FAQ</span><span aria-hidden="true">→</span></a>
+            <a href="https://harshil-kumar-4.github.io/portfolio/" target="_blank" rel="noopener noreferrer" class="btn-spatial" style="background: rgba(255,255,255,0.12); color: #FFFFFF; border: 1px solid rgba(255,255,255,0.28);"><span>About Me</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-story">
+    <div class="container">
+      <div class="footer-links">
+        <a href="#top">Back to Top ↑</a>
+        <a href="capabilities.html">Platform Capabilities &amp; Specialist Roles</a>
+        <a href="capabilities.html#capability-matrix">Provider Status Matrix</a>
+        <a href="https://harshil-kumar-4.github.io/portfolio/" target="_blank" rel="noopener noreferrer">About Me ↗</a>
+      </div>
+      <p class="mono" style="font-size: 0.78rem;">
+        Intelligent Cloud Economics Control Plane · Reliability-Constrained FinOps · Pluggable Cloud &amp; Local AI · Reversible GitOps
+      </p>
+    </div>
+  </footer>
+
+  <script src="story-public.js"></script>
+</body>
+</html>
