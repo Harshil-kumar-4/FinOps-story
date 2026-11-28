@@ -5043,3 +5043,133 @@ div[id] {
     scroll-behavior: auto !important;
   }
 }
+
+
+/* ==========================================================================
+   V3 EDITORIAL POLISH — CLEAN SCROLLBAR & OPEN 3-ITEM FUTURE SCOPE HORIZON
+   (Preserves 100% of original palette & theme tokens)
+   ========================================================================== */
+html {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+}
+
+.future-horizon-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  border-top: 1px solid var(--ui-border);
+  border-bottom: 1px solid var(--ui-border);
+  padding: 36px 0;
+}
+
+.future-horizon-item {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 4px 0 4px 20px;
+  border-left: 2px solid var(--ui-border);
+  transition: border-color 0.28s ease, transform 0.28s ease;
+}
+
+.future-horizon-item:hover {
+  border-left-color: var(--ui-primary);
+  transform: translateY(-3px);
+}
+
+.future-horizon-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.future-horizon-num {
+  font-family: var(--font-display, "Plus Jakarta Sans", sans-serif);
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: var(--ui-primary);
+  opacity: 0.82;
+  line-height: 1;
+}
+
+.future-horizon-item h3 {
+  font-size: 1.12rem;
+  line-height: 1.28;
+  color: var(--ui-text-primary);
+  margin: 0;
+}
+
+.future-horizon-item p {
+  font-size: 0.9rem;
+  line-height: 1.66;
+  color: var(--ui-text-secondary);
+  margin: 0;
+  flex: 1;
+}
+
+.future-horizon-scope {
+  font-size: 0.74rem;
+  color: var(--ui-text-muted);
+  padding-top: 10px;
+  border-top: 1px dashed var(--ui-border);
+}
+
+/* Tactile Editorial Polish — Silky Motion & Less-Boxy Breathing Room */
+.surface-card,
+.pillar-card,
+.funnel-stage-card,
+.gap-card,
+.evolution-card,
+.cap-layer-card,
+.faq-item {
+  transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.34s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.28s ease;
+}
+
+.pillar-card:hover,
+.funnel-stage-card:hover,
+.gap-card:hover,
+.evolution-card:hover,
+.cap-layer-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--ui-border-strong);
+}
+
+.overview-flow-grid .flow-step-card,
+.autonomy-grid .autonomy-card {
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.32s ease;
+}
+.overview-flow-grid .flow-step-card:hover,
+.autonomy-grid .autonomy-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--ui-primary);
+}
+
+.btn-spatial {
+  transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.26s ease, border-color 0.22s ease, background-color 0.22s ease;
+}
+.btn-spatial:hover {
+  transform: translateY(-2px);
+}
+
+.provider-pill,
+.win-chip,
+.seg-btn {
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.22s ease, background-color 0.22s ease, color 0.22s ease;
+}
+.provider-pill:hover,
+.win-chip:hover {
+  transform: translateY(-1px);
+  border-color: var(--ui-primary);
+}
+
+@media (max-width: 960px) {
+  .future-horizon-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
