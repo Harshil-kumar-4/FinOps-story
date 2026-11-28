@@ -432,93 +432,27 @@
     }
   ];
 
-  const PUBLIC_ROADMAP = [
+  const PUBLIC_FUTURE_SCOPE = [
     {
-      status: "implemented",
-      badge: "Implemented",
-      cls: "col-implemented",
-      title: "Live in the Platform Today",
-      subtitle: "End-to-end closed-loop core verified across deterministic financial & safety scenarios.",
-      items: [
-        {
-          head: "Core Control Plane & Floating Island Workspace",
-          body: "Dual-Mode Control Studio, Multi-Lens Composite Reports, Conversational Co-Pilot drawer, Policy Simulator, and Live 3-Light System Health Pod."
-        },
-        {
-          head: "7 Core Coordinated FinOps Specialists",
-          body: "Scribe, Nexus, Watcher, Plumb, Augur, Apex, and Charta collaborating in one unified run with zero double-counted dollars."
-        },
-        {
-          head: "Production Safety Veto & Fail-Closed Guards",
-          body: "Independent SRE safety gate checking memory headroom, SLO error budgets, health signals, and missing-telemetry confidence caps."
-        },
-        {
-          head: "Pre-Deploy IaC Cost Gate & Protected IDE Bridge",
-          body: "Shift-left Pull Request cost/tag evaluation from synced rate catalogs plus read-only OAuth-protected IDE/MCP context with confused-deputy protection."
-        },
-        {
-          head: "Graduated A0–A4 Autonomy & Reversible GitOps",
-          body: "Separation-of-duties approvals, track-record-earned A4 policy automation, paired forward + rollback Customer-CI PRs, and sub-5s emergency stop."
-        },
-        {
-          head: "Full Microsoft Azure Wedge & Kubernetes HPA Guard",
-          body: "End-to-end Azure discovery, enterprise billing/commitment reconciliation, VM/Scale-Set/Storage sizing, and Kubernetes HPA loop & OOM protection."
-        },
-        {
-          head: "Universal Multi-Model & $0 Local LLM Support",
-          body: "Seamless switching between Platform-Managed AI, BYOK (OpenAI, Azure, Claude, Gemini), and $0 local models (Qwen, DeepSeek, Llama) with Input/Output token cost metering."
-        },
-        {
-          head: "Multi-Channel Notification & Approval Hub",
-          body: "Masked self-service delivery and signed interactive callbacks across Slack, Microsoft Teams, Google Chat, Email digests, and custom webhooks."
-        }
-      ]
+      num: "01",
+      tag: "Ecosystem Expansion",
+      title: "Live Production Multi-Cloud & Data Connectors",
+      body: "Extending AWS, Google Cloud, Oracle Cloud, Snowflake, Databricks, and BigQuery beyond our live multi-cloud enterprise simulation and normalized health probes into direct customer-account production billing and warehouse ingestion.",
+      scope: "Native billing exports · Live warehouse telemetry"
     },
     {
-      status: "in_progress",
-      badge: "In Progress",
-      cls: "col-progress",
-      title: "Active Expansion & Hardening",
-      subtitle: "Extending live normalized health probes into full multi-cloud billing & large-scale simulation.",
-      items: [
-        {
-          head: "Multi-Cloud Billing & Optimization Pipelines",
-          body: "Expanding beyond live normalized health probes and capability scorecards into full native billing export ingestion and SKU catalogs across AWS, Google Cloud, and Oracle Cloud."
-        },
-        {
-          head: "Data Warehouse & Lakehouse Cost Connectors",
-          body: "Extending compute/query optimization and unit-cost attribution connectors across Snowflake, Databricks, and BigQuery workloads."
-        },
-        {
-          head: "Agent Fine-Tuning & Multi-Model Stress Testing",
-          body: "Benchmarking narrative precision, latency, and token efficiency across commercial frontier models and quantized self-hosted Qwen / DeepSeek / Llama deployments."
-        },
-        {
-          head: "Enterprise-Scale Fleet & Chaos Simulation",
-          body: "High-cardinality multi-account stress testing across tens of thousands of ephemeral containers, spot fleets, and multi-currency billing hierarchies."
-        }
-      ]
+      num: "02",
+      tag: "SRE Horizon",
+      title: "Autonomous SRE Incident Triage Specialist (Triage)",
+      body: "Dedicated strictly read-only diagnostic specialist correlating live APM traces, deployment blast-radius lineage, SLO burn alerts, and on-call runbooks to accelerate root-cause handoffs during active production incidents.",
+      scope: "Read-only A0 diagnostics · Zero write access"
     },
     {
-      status: "future",
-      badge: "Future Scope",
-      cls: "col-future",
-      title: "Enterprise Ecosystem Horizon",
-      subtitle: "Planned SRE incident triage expansion, deployment packaging, and ITSM workflows.",
-      items: [
-        {
-          head: "Autonomous SRE Incident Triage Specialist (Triage)",
-          body: "Dedicated read-only incident triage facility correlating live APM traces, deployment blast-radius lineage, SLO burn alerts, and on-call handoff briefs during active production incidents."
-        },
-        {
-          head: "Turnkey Customer-Cloud Deployment Engine",
-          body: "Guided self-hosted packaging to deploy the entire control plane directly inside a customer's own cloud boundary with tailored availability and budget tiers."
-        },
-        {
-          head: "Bi-Directional Enterprise ITSM Integrations",
-          body: "Native two-way synchronization with Jira, ServiceNow Change Management, and PagerDuty live incident freeze calendars alongside GitOps workflows."
-        }
-      ]
+      num: "03",
+      tag: "Enterprise Workflow",
+      title: "Bi-Directional Enterprise ITSM Integrations",
+      body: "Native two-way synchronization with Jira, ServiceNow Change Management, and PagerDuty live incident freeze calendars alongside existing Customer-CI GitOps Pull Request and chat approval workflows.",
+      scope: "Change-calendar sync · Live freeze guardrails"
     }
   ];
 
@@ -692,7 +626,7 @@ On-Call Brief: Hold all FinOps changes; route root-cause trace to Checkout SRE o
       tone: "coral",
       title: "Zero-Secret Read-Only Discovery & Customer-Controlled GitOps Delivery",
       desc: "Onboards via passwordless read-only federation (storing zero cloud write keys) and delivers approved optimizations strictly as paired forward + rollback Pull Requests inside your own CI/CD pipelines.",
-      pills: ["Microsoft Azure (Live)", "Kubernetes HPA & Memory (Live)", "Slack / Teams / GChat / Email (Live)", "AWS · GCP · OCI · Snowflake · Databricks (In Progress)"]
+      pills: ["Microsoft Azure (Live)", "Kubernetes HPA & Memory (Live)", "Multi-Cloud & Data Simulation (Live)", "Turnkey Multi-Cloud Deployment (Live)", "Slack / Teams / GChat / Email (Live)"]
     }
   ];
 
@@ -705,46 +639,39 @@ On-Call Brief: Hold all FinOps changes; route root-cause trace to Checkout SRE o
       gov: "Role-based access, tenant isolation, and disabled approval CTAs on safety-vetoed items."
     },
     {
-      area: "Universal Cloud BYOK & $0 Self-Hosted Local AI",
+      area: "Universal Cloud BYOK, $0 Local AI & Fail-Closed AI Gate",
       status: "implemented",
       statusLabel: "Implemented",
-      scope: "Switch between Platform-Managed AI, BYOK (OpenAI, Azure OpenAI, Anthropic Claude, Google Gemini), and $0 local models (Qwen, DeepSeek, Llama) with Input/Output token cost metering.",
-      gov: "Masked encrypted keys, zero LLM currency math, and 100% deterministic offline continuity."
+      scope: "Switch between Platform-Managed AI, BYOK (OpenAI, Azure OpenAI, Anthropic Claude, Google Gemini), and $0 local models (Qwen, DeepSeek, Llama) with Input/Output token cost metering and strict fail-closed live-AI enforcement.",
+      gov: "Masked encrypted keys, zero LLM currency math, and zero silent fake-AI fallback."
     },
     {
       area: "7 Core Specialist Roles & Production Safety Veto",
       status: "implemented",
       statusLabel: "Implemented",
-      scope: "All 7 core FinOps specialists (Scribe, Nexus, Watcher, Plumb, Augur, Apex, Charta) live with sizing-before-commitment deduplication, memory/IOPS checks, SLO vetoes, and fail-closed health handling.",
+      scope: "All 7 core FinOps specialists (Scribe, Nexus, Watcher, Plumb, Augur, Apex, Charta) live with multi-step reasoning, sizing-before-commitment deduplication, memory/IOPS checks, SLO vetoes, and fail-closed health handling.",
       gov: "Unconditional SRE safety veto overrides any recommendation confidence score."
     },
     {
-      area: "Microsoft Azure & Kubernetes Workload Optimization",
+      area: "Microsoft Azure, Kubernetes & Enterprise Multi-Cloud Simulation",
       status: "implemented",
       statusLabel: "Implemented",
-      scope: "Zero-secret read-only discovery, enterprise billing & Reservation reconciliation, VM/Scale-Set/Disk/Snapshot sizing, and Kubernetes HPA feedback-loop + working-set memory guards.",
-      gov: "Passwordless read-only onboarding + paired forward & rollback Terraform / Bicep / Helm PRs."
+      scope: "Zero-secret read-only Azure discovery, enterprise billing & Reservation reconciliation, Kubernetes HPA & working-set memory guards, plus a full multi-cloud & data-platform enterprise simulation environment.",
+      gov: "Passwordless read-only onboarding + paired forward & rollback Customer-CI Pull Requests."
     },
     {
-      area: "Pre-Deploy IaC Cost Gate & Multi-Channel Approvals",
+      area: "Turnkey Multi-Cloud Deployment & Pre-Deploy Cost Guardrails",
       status: "implemented",
       statusLabel: "Implemented",
-      scope: "Pull Request cost/tag/budget guardrails, OAuth-protected read-only IDE bridge, graduated A0–A4 autonomy, sub-5s emergency stop, and Slack/Teams/Google Chat/Email notifications.",
-      gov: "Separation-of-duties sign-off, replay-protected callbacks, and track-record-gated A4 cohorts."
+      scope: "Guided budget- and posture-aware deployment planner with turnkey self-hosted multi-cloud deployment stacks (Rapid & Enterprise-Hardened), Pull Request cost/tag guardrails, graduated A0–A4 autonomy, and sub-5s emergency stop.",
+      gov: "Customer-owned cloud boundary, separation-of-duties approvals, and track-record-gated A4 cohorts."
     },
     {
-      area: "AWS, Google Cloud & Oracle Cloud Expansion",
-      status: "in_progress",
-      statusLabel: "In Progress",
-      scope: "Normalized operational health probes, federated auth contracts, and capability scorecards are live; full native billing export ingestion and SKU catalog pipelines are in progress.",
+      area: "Live Production Multi-Cloud & Data Platform Connectors",
+      status: "future",
+      statusLabel: "Future Scope",
+      scope: "Extending AWS, Google Cloud, Oracle Cloud, Snowflake, Databricks, and BigQuery beyond live simulation and normalized health probes into full native customer-account billing and warehouse ingestion.",
       gov: "Provider-neutral safety contract ensures identical fail-closed behavior across every cloud."
-    },
-    {
-      area: "Snowflake, Databricks, BigQuery & Fleet Stress Testing",
-      status: "in_progress",
-      statusLabel: "In Progress",
-      scope: "Expanding warehouse/cluster optimization connectors alongside multi-model agent fine-tuning and high-cardinality enterprise fleet stress simulation.",
-      gov: "Read-only query/warehouse profiling with human-reviewed configuration PRs."
     },
     {
       area: "Autonomous SRE Incident Triage Specialist (Triage)",
@@ -754,11 +681,11 @@ On-Call Brief: Hold all FinOps changes; route root-cause trace to Checkout SRE o
       gov: "Strictly read-only A0 diagnostic handoff; zero infrastructure write access."
     },
     {
-      area: "Turnkey Customer-Cloud Deployment & Enterprise ITSM",
+      area: "Bi-Directional Enterprise ITSM Integrations",
       status: "future",
       statusLabel: "Future Scope",
-      scope: "Guided self-hosted customer-cloud deployment packaging plus bi-directional Jira, ServiceNow Change Management, and PagerDuty incident freeze connectors.",
-      gov: "Customer-owned cloud boundary, network isolation options, and change-calendar synchronization."
+      scope: "Native two-way synchronization with Jira, ServiceNow Change Management, and PagerDuty live incident freeze calendars alongside Customer-CI GitOps workflows.",
+      gov: "Automated change-calendar awareness and live incident freeze enforcement."
     }
   ];
 
@@ -792,8 +719,8 @@ On-Call Brief: Hold all FinOps changes; route root-cause trace to Checkout SRE o
       a: "Automation (`A4`) is never a global switch. Every workload starts under human review (`A1–A3`). Only specific, low-risk reversible non-production action cohorts that prove a sustained track record of audited executions with **zero rollbacks** can graduate to policy-automated GitOps PRs—and a single post-deploy regression or emergency stop click (<5 seconds) immediately demotes the cohort back to human approval."
     },
     {
-      q: "What is live today versus in progress and future scope across cloud, data, and SRE capabilities?",
-      a: "The complete closed-loop control plane, all **7 core FinOps specialist roles** (`Scribe`, `Nexus`, `Watcher`, `Plumb`, `Augur`, `Apex`, `Charta`), universal Cloud/Local AI gateway, reversible GitOps workflow, Microsoft Azure wedge, and Kubernetes HPA/memory optimization are **Implemented**. Normalized health probes and capability scorecards are live for AWS, Google Cloud, and Oracle Cloud while full native billing export pipelines, Snowflake/Databricks/BigQuery connectors, and enterprise fleet simulations are **In Progress**. Our **Autonomous SRE Incident Triage Specialist (`Triage`)**, turnkey customer-cloud deployment engine, and bi-directional Jira/ServiceNow/PagerDuty connectors are **Future Scope**."
+      q: "What is built end-to-end today versus reserved for future scope?",
+      a: "The complete closed-loop control plane—all **7 core FinOps specialist roles** (`Scribe`, `Nexus`, `Watcher`, `Plumb`, `Augur`, `Apex`, `Charta`), universal Cloud/$0 Local AI gateway with fail-closed live-AI enforcement, reversible GitOps workflow, Microsoft Azure & Kubernetes optimization, full multi-cloud/data enterprise simulation, and turnkey self-hosted multi-cloud deployment—is **built end-to-end**. Only **3 Future Scope** extensions remain on our horizon: (1) live customer-account production connectors for AWS/GCP/OCI/Snowflake/Databricks/BigQuery, (2) the Autonomous SRE Incident Triage Specialist (`Triage`), and (3) bi-directional Jira/ServiceNow/PagerDuty ITSM integrations."
     }
   ];
 
@@ -1605,22 +1532,21 @@ On-Call Brief: Hold all FinOps changes; route root-cause trace to Checkout SRE o
   }
 
   /* ========================================================================
-     7. Public 3-Column Roadmap Grid (`index.html`)
+     7. Public 3-Item Future Scope Horizon Grid (`index.html`)
      ======================================================================== */
   const roadmapGrid = $("#public-roadmap-grid");
   if (roadmapGrid) {
-    roadmapGrid.innerHTML = PUBLIC_ROADMAP.map(
-      (col) => `
-      <div class="surface-card roadmap-col-card ${col.cls} interactive-glow">
-        <div>
-          <span class="status-badge ${col.status}"><span class="pip"></span>${col.badge}</span>
-          <h3 style="font-size: 1.2rem; margin-top: 10px;">${col.title}</h3>
-          <p style="font-size: 0.83rem; color: var(--ui-text-secondary); margin-top: 4px;">${col.subtitle}</p>
+    roadmapGrid.innerHTML = PUBLIC_FUTURE_SCOPE.map(
+      (item) => `
+      <article class="future-horizon-item">
+        <div class="future-horizon-top">
+          <span class="future-horizon-num">${item.num}</span>
+          <span class="status-badge future"><span class="pip"></span>${item.tag}</span>
         </div>
-        <ul class="roadmap-item-list">
-          ${col.items.map((it) => `<li><strong>${it.head}</strong>${it.body}</li>`).join("")}
-        </ul>
-      </div>
+        <h3>${item.title}</h3>
+        <p>${item.body}</p>
+        <div class="future-horizon-scope mono">${item.scope}</div>
+      </article>
     `
     ).join("");
   }
